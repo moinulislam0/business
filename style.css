@@ -1,0 +1,2 @@
+html { scroll-behavior: smooth; }
+.slider-container { transition: transform 0.5s ease-in-out; }

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Details - Business Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* গ্রিড কন্টেইনারের ভেতরে বক্সটি যাতে পুরো জায়গা নেয় */
+      #display-area {
+        grid-column: 1 / -1; 
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 pt-20">
+    <!-- NAVIGATION BAR -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold text-blue-600">Business<span class="text-gray-700">Pro</span></a>
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="hover:text-blue-600 transition">Home</a>
+          <a href="about.html" class="text-blue-600 font-bold transition">About</a>
+          <a href="contact.html" class="hover:text-blue-600 transition">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="py-12">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Learn More About Us</h2>
+
+        <!-- Image Grid -->
+        <div id="card-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Card 1 -->
+          <div class="info-trigger cursor-pointer overflow-hidden rounded-xl shadow-md bg-white border-2 border-transparent hover:border-blue-500 transition" 
+               data-title="Our Mission" 
+               data-content="Our mission is to empower businesses with cutting-edge technology and strategic solutions. We focus on providing high-quality services that help our clients scale their revenue and optimize their operations.">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover" />
+            <div class="p-4 text-center font-bold">Our Mission</div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="info-trigger cursor-pointer overflow-hidden rounded-xl shadow-md bg-white border-2 border-transparent hover:border-blue-500 transition"
+               data-title="Our Vision"
+               data-content="Our vision is to become a global leader in corporate consulting. We aim to bridge the gap between technology and traditional business models, creating a future where every small and large enterprise can thrive through digital transformation.">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover" />
+            <div class="p-4 text-center font-bold">Our Vision</div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="info-trigger cursor-pointer overflow-hidden rounded-xl shadow-md bg-white border-2 border-transparent hover:border-blue-500 transition"
+               data-title="Our History"
+               data-content="Starting in 2013, BusinessPro has worked with over 500+ global companies. We began as a small team of three and have now grown into a family of 50+ experts. Over the last decade, we have won multiple awards.">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover" />
+            <div class="p-4 text-center font-bold">Our History</div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="info-trigger cursor-pointer overflow-hidden rounded-xl shadow-md bg-white border-2 border-transparent hover:border-blue-500 transition"
+               data-title="Our Core Values"
+               data-content="Integrity, Innovation, and Impact are the pillars of BusinessPro. We maintain transparency in every project and ensure that our solutions create a lasting positive impact on our clients' business growth.">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover" />
+            <div class="p-4 text-center font-bold">Our Core Values</div>
+          </div>
+
+          <!-- DISPLAY AREA (এটি জাভাস্ক্রিপ্ট দিয়ে কার্ডগুলোর মাঝে মুভ করবে) -->
+          <div id="display-area" class="hidden bg-white p-10 rounded-2xl shadow-xl border-t-8 border-blue-600 my-4">
+            <div class="flex justify-between items-start">
+              <h3 id="detail-title" class="text-3xl font-bold text-blue-600 mb-4"></h3>
+              <button onclick="closeDetails()" class="text-gray-400 hover:text-red-500 text-2xl">
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+            <p id="detail-content" class="text-gray-700 text-lg leading-relaxed"></p>
+            <div class="mt-6 flex items-center text-blue-500 font-semibold cursor-pointer hover:underline" onclick="closeDetails()">
+              <i class="fas fa-arrow-up mr-2"></i> Close Details
+            </div>
+          </div>
+
+          <!-- Card 5 (Next Row) -->
+          <div class="info-trigger cursor-pointer overflow-hidden rounded-xl shadow-md bg-white border-2 border-transparent hover:border-blue-500 transition" 
+               data-title="Our Team" 
+               data-content="We have a diverse team of professionals dedicated to your success. Our experts work collaboratively to ensure every project exceeds expectations.">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover" />
+            <div class="p-4 text-center font-bold">Our Team</div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="info-trigger cursor-pointer overflow-hidden rounded-xl shadow-md bg-white border-2 border-transparent hover:border-blue-500 transition" 
+               data-title="Our Technology" 
+               data-content="We use the latest tools and frameworks to build scalable and high-performance solutions for our clients.">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover" />
+            <div class="p-4 text-center font-bold">Our Technology</div>
+          </div>
+
+        </div> <!-- Grid Ends -->
+
+        <div id="placeholder-text" class="text-center text-gray-400 italic mt-8">
+          Click on any picture above to see details between rows.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-white py-8 text-center mt-12">
+      <p>&copy; 2023 BusinessPro. All rights reserved.</p>
+    </footer>
+
+    <script>
+      const triggers = document.querySelectorAll(".info-trigger");
+      const displayArea = document.getElementById("display-area");
+      const placeholder = document.getElementById("placeholder-text");
+      const detailTitle = document.getElementById("detail-title");
+      const detailContent = document.getElementById("detail-content");
+      const grid = document.getElementById("card-grid");
+
+      triggers.forEach((trigger) => {
+        trigger.addEventListener("click", function () {
+          const title = this.getAttribute("data-title");
+          const content = this.getAttribute("data-content");
+
+          // ১. কতটি কলাম আছে তা বের করা (Responsive)
+          let cols = 1;
+          if (window.innerWidth >= 1024) cols = 4; // LG screen
+          else if (window.innerWidth >= 640) cols = 2; // SM/MD screen
+
+          // ২. ক্লিক করা কার্ডের ইনডেক্স বের করা
+          const allCards = Array.from(document.querySelectorAll(".info-trigger"));
+          const index = allCards.indexOf(this) + 1;
+
+          // ৩. এই লাইনের শেষ কার্ডের ইনডেক্স বের করা (যেখানে বক্সটি বসবে)
+          let insertAfterIndex = Math.ceil(index / cols) * cols;
+          if (insertAfterIndex > allCards.length) insertAfterIndex = allCards.length;
+
+          // ৪. বক্সটিকে সঠিক পজিশনে মুভ করা
+          const targetCard = allCards[insertAfterIndex - 1];
+          targetCard.after(displayArea);
+
+          // ৫. কন্টেন্ট আপডেট এবং শো করা
+          detailTitle.innerText = title;
+          detailContent.innerText = content;
+          displayArea.classList.remove("hidden");
+          placeholder.classList.add("hidden");
+
+          // স্ক্রল করে বক্সের কাছে নিয়ে যাওয়া
+          setTimeout(() => {
+            displayArea.scrollIntoView({ behavior: "smooth", block: "center" });
+          }, 100);
+        });
+      });
+
+      function closeDetails() {
+        displayArea.classList.add("hidden");
+        placeholder.classList.remove("hidden");
+      }
+    </script>
+  </body>
+</html>
